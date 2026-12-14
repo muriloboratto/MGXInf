@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv*/
+*.egg-info/
+build/
+dist/
+results/
+*.slurm.out
+*.slurm.err
+/mgxinf-dual-*.log
+.DS_Store
+.mgxinf/
+models/Qwen2.5-0.5B-Instruct
+models/.Qwen2.5-0.5B-Instruct.partial/

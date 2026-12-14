@@ -1,0 +1,14 @@
+{
+  "schema_version": "1.0",
+  "system": "local",
+  "engine": {"model": "synthetic-smoke", "engine": "mock"},
+  "workload": {
+    "seed": 42,
+    "input_length": 128,
+    "output_length": 8,
+    "concurrency": 2,
+    "num_requests": 4,
+    "warmup": 1,
+    "repeats": 2
+  }
+}

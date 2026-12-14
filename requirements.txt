@@ -1,0 +1,2 @@
+# The MGXInf benchmark client uses the Python standard library.
+# Install the test extra for development. Install vLLM separately on the GPU host.

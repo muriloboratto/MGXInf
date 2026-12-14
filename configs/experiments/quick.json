@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "system": "AUTO",
+  "engine": {
+    "model": "qwen-0.5b",
+    "engine": "vllm",
+    "precision": "fp16",
+    "parallelism": "SINGLE",
+    "gpus": 1,
+    "nodes": 1,
+    "max_model_len": 512,
+    "gpu_memory_utilization": 0.8,
+    "enforce_eager": true,
+    "port": "AUTO",
+    "token_accounting": "AUTO"
+  },
+  "workload": {
+    "input_length": 128,
+    "output_length": 32,
+    "concurrency": 2,
+    "num_requests": 8,
+    "warmup": 1,
+    "repeats": 1
+  },
+  "output": "results/"
+}
